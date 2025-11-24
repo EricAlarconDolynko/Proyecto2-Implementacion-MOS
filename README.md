@@ -9,3 +9,5 @@ En este repositorio encontrará el notebook en el que se desarollo el informe de
 
 Adicionalmente los mapas en previsualización de github pueden causar problemas, es mejor abrir el notebook desde un editor de código, independientemente en la sección de mapas hay pantallazos por si hay problemas de carga.
 
+Las soluciones proporcionadas podrían ser más optimas, pero conllevaban tiempos de computación mucho más grandes, si desea ver la solución optima puede correr el código y aproximadamente todo debería cargar en menos de 15 horas.
+
